@@ -91,6 +91,20 @@
       .tcard .trole { font-size: 0.78rem; color: #6B6560; font-weight: 400; }
       .tcard .tlink { font-size: 0.8rem; color: #6B6560; text-decoration: underline; margin-top: 10px; display: inline-block; }
       .tcard .tlink:hover { color: #2D5F6F; }
+      .prog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; max-width: 62rem; margin: 0 auto; }
+      .prog-card { background: #FFFFFF; border: 1px solid #E7DDD6; border-radius: 14px; padding: 1.35rem 1.4rem 1.25rem; display: flex; flex-direction: column; text-align: left; }
+      .prog-card.p-slate { border-top: 3px solid #8A9BA3; }
+      .prog-card.p-teal { border-top: 3px solid #2D5F6F; }
+      .prog-card.p-rose { border-top: 3px solid #D4A0A0; }
+      .prog-len { font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; margin: 0 0 6px; color: #6B6560; }
+      .prog-card h3 { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.35rem; font-weight: 600; margin: 0 0 12px; line-height: 1.2; }
+      .prog-card h3 a { color: #2E2A26; text-decoration: none; }
+      .prog-card h3 a:hover { color: #2D5F6F; }
+      .prog-price { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.75rem; font-weight: 600; color: #2D5F6F; margin: 0; line-height: 1.1; }
+      .prog-price span { font-family: Raleway, sans-serif; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #6B6560; margin-left: 6px; }
+      .prog-plan, .prog-std { font-size: 0.8rem; color: #6B6560; margin: 6px 0 0; line-height: 1.45; }
+      .prog-link { margin-top: 14px; font-size: 0.82rem; font-weight: 700; color: #2D5F6F; text-decoration: underline; }
+      .prog-link:hover { color: #244c59; }
     </style>
       <script type="application/ld+json">
     {
@@ -134,7 +148,7 @@
           "@id": "https://www.clarityintomomentum.com/#cylee",
           "name": "Cylee Pressley",
           "jobTitle": "Certified Health & Wellness Coach",
-          "description": "Certified Health & Life Coach (Health Coach Institute), Advanced Health & Wellness Coach, and NBHWC board certification candidate. Helps women feeling stuck, foggy, or far from themselves find their way back.",
+          "description": "Certified Health & Life Coach, HCI (Health Coach Institute), and Advanced Health & Wellness Coach. Helps women feeling stuck, foggy, or far from themselves find their way back.",
           "worksFor": { "@id": "https://www.clarityintomomentum.com/#business" },
           "url": "https://www.clarityintomomentum.com/about.html",
           "sameAs": ["https://www.linkedin.com/in/cylee-clarityintomomentum/"],
@@ -159,7 +173,7 @@
         <a href="faq.html">FAQ</a>
         <a href="contact.html">Contact</a>
       </nav>
-      <a class="button button-small" href="contact.html">Book a clarity call</a>
+      <a class="button button-small" href="https://calendly.com/cylee1616" target="_blank" rel="noopener">Book a clarity call</a>
     </header>
 
     <main>
@@ -176,9 +190,9 @@
                 <a class="button" href="programs-comparison.html">Find the program that fits</a>
               </div>
               <div class="credentials" aria-label="Credentials">
-                <span><i data-lucide="badge-check"></i> Certified Health &amp; Life Coach · HCI</span>
+                <span><i data-lucide="badge-check"></i> Certified Health &amp; Life Coach, HCI</span>
                 <span><i data-lucide="badge-check"></i> Advanced Health &amp; Wellness Coach</span>
-                <span><i data-lucide="clock"></i> NBHWC Candidate</span>
+                <span><i data-lucide="notebook"></i> NBHWC coach training</span>
               </div>
             </div>
             <div class="hero-b-photo">
@@ -263,6 +277,39 @@
               <h3>Build momentum</h3>
               <p>Small wins compound into confidence</p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-cream" id="programs">
+        <div class="section-inner tight">
+          <p class="sec-eyebrow">Programs</p>
+          <h2 class="sec-title">Three ways to work together</h2>
+          <p class="sec-sub">Founding rates for 1:1 coaching on Zoom, built around your life.</p>
+          <div class="prog-grid">
+            <article class="prog-card p-slate">
+              <p class="prog-len">4 weeks</p>
+              <h3><a href="work-with-me.html#clear-focused-forward">Clear. Focused. Forward.</a></h3>
+              <p class="prog-price">$360 <span>founding rate</span></p>
+              <p class="prog-std">Standard rate $400</p>
+              <a class="prog-link" href="work-with-me.html#clear-focused-forward">See program details</a>
+            </article>
+            <article class="prog-card p-teal">
+              <p class="prog-len">8 weeks</p>
+              <h3><a href="work-with-me.html#momentum">Momentum</a></h3>
+              <p class="prog-price">$720 <span>founding rate</span></p>
+              <p class="prog-plan">or 2 payments of $360</p>
+              <p class="prog-std">Standard rate $800</p>
+              <a class="prog-link" href="work-with-me.html#momentum">See program details</a>
+            </article>
+            <article class="prog-card p-rose">
+              <p class="prog-len">12 weeks</p>
+              <h3><a href="work-with-me.html#whole-life-rebuild">The Whole-Life Rebuild</a></h3>
+              <p class="prog-price">$1,080 <span>founding rate</span></p>
+              <p class="prog-plan">or 3 payments of $360</p>
+              <p class="prog-std">Standard rate $1,200</p>
+              <a class="prog-link" href="work-with-me.html#whole-life-rebuild">See program details</a>
+            </article>
           </div>
         </div>
       </section>
