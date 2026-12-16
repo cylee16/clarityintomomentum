@@ -866,6 +866,28 @@ cite {
   .program-row-inner { grid-template-columns: 1fr; gap: 24px; padding: 26px; }
 }
 
+@media (max-width: 640px) {
+  .program-row .button {
+    display: block;
+    white-space: nowrap;
+    line-height: 1.2;
+    padding: 14px 16px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 400px) {
+  .program-row .button {
+    font-size: 15px;
+    padding: 14px 10px;
+  }
+}
+
+@media (max-width: 340px) {
+  .program-row-inner { padding: 22px 12px; }
+  .program-row .button { padding: 12px 8px; }
+}
+
 
 /* ===== FAQ (accordion) ===== */
 .faq-list { display: flex; flex-direction: column; gap: 12px; }
