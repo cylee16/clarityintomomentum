@@ -866,6 +866,16 @@ cite {
   .program-row-inner { grid-template-columns: 1fr; gap: 24px; padding: 26px; }
 }
 
+@media (max-width: 640px) {
+  .program-row .button {
+    display: block;
+    white-space: normal;
+    line-height: 1.35;
+    padding: 14px 16px;
+    text-align: center;
+  }
+}
+
 
 /* ===== FAQ (accordion) ===== */
 .faq-list { display: flex; flex-direction: column; gap: 12px; }
