@@ -1048,3 +1048,99 @@ cite {
   .brand-text { font-size: 1.3rem; }
   .brand-star { width: 22px; height: 22px; }
 }
+
+/* Google Reviews */
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 62rem;
+  margin: 0 auto;
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--teal);
+  border-radius: 14px;
+  padding: 1.5rem 1.6rem;
+}
+
+.review-card.review-rose {
+  border-top-color: var(--rose);
+}
+
+.review-stars {
+  margin: 0 0 6px;
+  color: var(--teal);
+  font-size: 0.95rem;
+  letter-spacing: 0.14em;
+  line-height: 1;
+}
+
+.review-source {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.review-card blockquote {
+  flex: 1;
+  margin: 0 0 14px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.review-card blockquote p {
+  color: var(--ink);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.08rem;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+.review-name {
+  margin: 0;
+  color: var(--teal);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.review-more {
+  margin: 22px 0 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.review-more a {
+  color: var(--teal);
+  text-decoration: underline;
+}
+
+.review-more a:hover {
+  color: var(--teal-dark);
+}
+
+@media (max-width: 720px) {
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .review-card {
+    padding: 1.3rem 1.25rem;
+  }
+}
