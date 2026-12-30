@@ -191,6 +191,67 @@
         .tools-grid { grid-template-columns: 1fr 1fr; }
         .promise .lead-no { font-size: 1.3rem; }
       }
+      /* Quiet next-step offer under the free Reset signup */
+      .experiment-offer-section .section-inner {
+        padding-top: 40px;
+        padding-bottom: 44px;
+      }
+      .experiment-offer {
+        max-width: 36rem;
+        margin: 0 auto;
+        text-align: center;
+      }
+      .experiment-offer h2 {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: 1.35rem;
+        font-weight: 600;
+        color: var(--ink);
+        line-height: 1.25;
+        margin-bottom: 8px;
+      }
+      .experiment-offer .experiment-sub {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-style: italic;
+        font-size: 1.05rem;
+        font-weight: 500;
+        color: var(--teal-dark);
+        line-height: 1.4;
+        margin-bottom: 14px;
+      }
+      .experiment-offer .experiment-body {
+        color: var(--muted);
+        font-size: 0.95rem;
+        font-weight: 500;
+        line-height: 1.7;
+        margin: 0 auto 22px;
+      }
+      .experiment-offer .button-secondary {
+        background: transparent;
+        color: var(--teal);
+        border-color: var(--teal);
+        min-height: 48px;
+        font-size: 0.95rem;
+      }
+      .experiment-offer .button-secondary:hover {
+        background: var(--teal-soft);
+        color: var(--teal-dark);
+        border-color: var(--teal-dark);
+      }
+      @media (max-width: 640px) {
+        .experiment-offer-section .section-inner {
+          padding-top: 32px;
+          padding-bottom: 36px;
+        }
+        .experiment-offer h2 {
+          font-size: 1.28rem;
+        }
+        .experiment-offer .experiment-body {
+          font-size: 0.92rem;
+        }
+        .experiment-offer .button-secondary {
+          width: 100%;
+        }
+      }
     </style>
   </head>
   <body>
@@ -288,6 +349,17 @@
                 <span class="trust-item"><span class="trust-dot"></span>Unsubscribe anytime</span>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-white experiment-offer-section">
+        <div class="section-inner">
+          <div class="experiment-offer">
+            <h2>Ready to go a little further?</h2>
+            <p class="experiment-sub">The 7-Day Unstuck Experiment, $27</p>
+            <p class="experiment-body">Seven grace-paced mornings, about 15 minutes each, with me in your inbox and a simple workbook to guide you. One small experiment a day, until you have real proof that it isn't too late. If you decide you want 1:1 coaching, your $27 is credited toward it when you enroll within 30 days after Day 7.</p>
+            <a class="button button-secondary" href="https://checkout.mailerlite.com/checkout/40298">Start the 7-Day Experiment →</a>
           </div>
         </div>
       </section>
