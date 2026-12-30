@@ -54,7 +54,7 @@ if (copyEmailBtn) {
 }
 
 // ───────────────────────────────────────────────
-// Sticky corner card — Clarity Starter Kit teaser
+// Sticky corner card — 10-Minute Unstuck Reset teaser
 // ───────────────────────────────────────────────
 (function() {
   // Don't show on the Resources page (they're already where the kit lives)
@@ -97,15 +97,15 @@ if (copyEmailBtn) {
   var card = document.createElement('div');
   card.className = 'cim-kit-card';
   card.setAttribute('role', 'complementary');
-  card.setAttribute('aria-label', 'Free Clarity Starter Kit offer');
+  card.setAttribute('aria-label', 'Free 10-Minute Unstuck Reset offer');
   card.innerHTML = [
     '<button class="cim-close" aria-label="Dismiss" type="button">×</button>',
     '<span class="cim-badge">✦ FREE</span>',
     '<p class="cim-title">Feeling stuck?</p>',
-    '<p class="cim-mobile-sub">Free Clarity Starter Kit</p>',
-    '<p class="cim-tagline">Start with the free Clarity Starter Kit.</p>',
-    '<p class="cim-desc">Six tools to help you see clearly where you are and what your next step might be.</p>',
-    '<a class="cim-btn" href="resources.html">Get the kit →</a>'
+    '<p class="cim-mobile-sub">Free 10-Minute Reset</p>',
+    '<p class="cim-tagline">Start with the free 10-Minute Reset.</p>',
+    '<p class="cim-desc">A free, 4-page phone-friendly guide to name what\'s keeping you stuck and test one doable experiment in the next 24 hours.</p>',
+    '<a class="cim-btn" href="resources.html">Get the Reset →</a>'
   ].join('');
 
   // Show after 30 seconds
